@@ -70,6 +70,5 @@ export default async function handler(request: Request) {
 
 // Netlify configuration schema for scheduled trigger
 export const config = {
-  path: "/.netlify/functions/attendance-audit",
   schedule: "30 23 * * *" // 11:30 PM daily cron
 };
